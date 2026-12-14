@@ -123,7 +123,7 @@ export const portfolio = {
       category: "Social Deduction Game",
       image: "/assets/mahkota-tahfidz.png",
       year: "2026",
-      demo: "https://hifzhclient-production.up.railway.app/",
+      demo: "https://mahkota-tahfidz.up.railway.app/",
     },
     {
       name: "Slicing Hanasui",
