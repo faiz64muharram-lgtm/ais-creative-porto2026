@@ -140,6 +140,13 @@ export const portfolio = {
       demo: "https://drive.google.com/drive/folders/1oTXQDpnwlXUv-YsPdLRpiHxFD7CnHqih?usp=sharing",
     },
     {
+      name: "Diaz Snack",
+      category: "Business Management",
+      image: "/assets/noname.png",
+      year: "2026",
+      demo: "https://faiz64muharram-lgtm.github.io/Diaz/",
+    },
+    {
       name: "The last ward",
       category: "Horror Game",
       image: "/assets/thelastword.png",
