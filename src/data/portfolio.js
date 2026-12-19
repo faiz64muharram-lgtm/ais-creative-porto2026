@@ -142,7 +142,7 @@ export const portfolio = {
     {
       name: "Diaz Snack",
       category: "Business Management",
-      image: "/assets/noname.png",
+      image: "/assets/diaz.png",
       year: "2026",
       demo: "https://faiz64muharram-lgtm.github.io/Diaz/",
     },
