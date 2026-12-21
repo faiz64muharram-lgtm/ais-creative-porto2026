@@ -7,7 +7,7 @@ export const portfolio = {
   brand: "Aiz Creative",
   name: "Ahmad Faiz Muharram",
   role: "Developer • Creator • Lifelong Learner",
-  profileImage: "/assets/image.png", // taruh fotomu di public/assets/profile.png
+  profileImage: "/assets/faiz.png", // taruh fotomu di public/assets/profile.png
 
   // TV di atas gerobak. Taruh video loop-mu di public/assets/tv.mp4 (tanpa suara, MP4/H.264 paling aman).
   tv: { video: "/assets/tv.mp4" },
